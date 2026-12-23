@@ -1,3 +1,7 @@
+## [2.3.2] - 24-12-2026
+
+- 🔧 chore: add test environment that shows the extension as a web page
+
 ## [2.3.1] - 23-12-2026
 
 - 🔧 chore: update homepage url to `morohoschidanieliosif.site`

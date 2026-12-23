@@ -1,0 +1,79 @@
+name: Deploy to GitHub Pages
+
+# A repository has a single GitHub Pages site and every deployment replaces all
+# of it. So each deployment contains both environments:
+#   /      the website, built from main
+#   /dev/  the extension as a web page, built from develop
+on:
+  workflow_call:
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+
+    environment:
+      name: github-pages
+      url: ${{ github.ref_name == 'develop' && format('{0}dev/', steps.deployment.outputs.page_url) || steps.deployment.outputs.page_url }}
+
+    env:
+      VITE_APP_TITLE: ${{ vars.VITE_APP_TITLE }}
+      VITE_EXTENSION_URL: ${{ vars.VITE_EXTENSION_URL }}
+      VITE_BUY_ME_A_COFFEE_URL: ${{ vars.VITE_BUY_ME_A_COFFEE_URL }}
+      VITE_GITHUB_URL: ${{ vars.VITE_GITHUB_URL}}
+      VITE_CHANGELOG_URL: ${{ vars.VITE_CHANGELOG_URL }}
+      VITE_PERSONAL_WEBSITE_URL: ${{ vars.VITE_PERSONAL_WEBSITE_URL }}
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: production
+
+      - name: Checkout develop
+        id: checkout-develop
+        uses: actions/checkout@v7
+        # A problem on develop must not block a production deployment
+        continue-on-error: ${{ github.ref_name != 'develop' }}
+        with:
+          ref: develop
+          path: development
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Build website
+        working-directory: production
+        run: |
+          npm install
+          npm run build:web
+
+      - name: Build extension as a web page
+        if: steps.checkout-develop.outcome == 'success'
+        continue-on-error: ${{ github.ref_name != 'develop' }}
+        working-directory: development
+        run: |
+          npm install
+          npm run build:extension:test
+          cp -r apps/extension/dist-test ../production/apps/web/dist/dev
+
+      - name: Upload to GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: production/apps/web/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -71,6 +71,21 @@ Fill in the values in `.env.shared`. Both apps read their title and links from i
 npm run dev:web
 ```
 
+### Run the extension as a web page
+
+```bash
+npm run dev:extension
+```
+
+To check the exact build that is published to the test environment:
+
+```bash
+npm run build:extension:test
+npm run preview:extension:test
+```
+
+The web page keeps its data in `localStorage`. Background checks, notifications and the badge need the `chrome.*` APIs, so test them with the extension loaded in Chrome.
+
 ### Load the extension in Chrome
 
 1. Build it:
@@ -93,6 +108,9 @@ Run these from the root of the repository.
 | `npm run dev:web` | Starts the website in development mode |
 | `npm run build:web` | Builds the website into `apps/web/dist` |
 | `npm run build:extension:chrome` | Builds the extension and adds the Chrome manifest |
+| `npm run dev:extension` | Starts the extension as a web page in development mode |
+| `npm run build:extension:test` | Builds the extension as a web page into `apps/extension/dist-test` |
+| `npm run preview:extension:test` | Serves the web page build locally |
 | `npm run lint` | Lints all apps |
 | `npm --workspace web run test` | Runs the website tests |
 | `npm --workspace extension run test` | Runs the extension tests |
@@ -100,6 +118,7 @@ Run these from the root of the repository.
 
 ## 🚢 Releases
 
+- **Test environment:** the extension as a web page, at [dualipinfo.online/dev](https://dualipinfo.online/dev/). Deployed when changes in `apps/extension` reach `develop`.
 - **Website:** deployed to GitHub Pages when changes in `apps/web` reach `main`.
 - **Extension:** built when changes in `apps/extension` reach `main`. Publishing to the Chrome Web Store is a manual run of the **Extension - production** workflow, with `confirm` checked.
 

@@ -12,7 +12,7 @@ export const themeConfiguration = (theme: Theme, mode: string) =>
         backgroundColor: `${theme === "dark" ? "gray.900" : "gray.100"}`,
       },
       "#root": {
-        maxWidth: "1280px",
+        maxWidth: mode === "production" ? "1280px" : "100%",
         margin: "0 auto",
         width: "490px",
         height: "auto",

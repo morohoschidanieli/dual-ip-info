@@ -6,6 +6,8 @@
     "build:web": "npm --workspace web run build",
     "build:extension": "npm --workspace extension run build",
     "build:extension:chrome": "npm run build:extension && cp apps/extension/src/manifests/chrome.json apps/extension/dist/manifest.json",
+    "build:extension:test": "npm --workspace extension run build:test",
+    "preview:extension:test": "npm --workspace extension run preview:test",
     "dev": "turbo run dev",
     "dev:web": "npm --workspace web run dev",
     "dev:extension": "npm --workspace extension run dev",

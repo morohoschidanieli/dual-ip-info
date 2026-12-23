@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tsconfigPaths from "vite-tsconfig-paths";
 import path, { resolve } from "path";
@@ -7,10 +7,33 @@ import { viteStaticCopy } from "vite-plugin-static-copy";
 
 dotenv.config({ path: resolve(__dirname, "../../.env.shared") });
 
-export default defineConfig({
+/**
+ * Mode used to publish the extension as a regular web page. Outside
+ * "production" mode the app doesn't use any chrome.* API.
+ */
+const TEST_MODE = "test";
+
+const markAsTestPage = (): Plugin => ({
+  name: "mark-as-test-page",
+  transformIndexHtml: (html) => ({
+    html: html.replace("<title>", "<title>[TEST] "),
+    tags: [
+      {
+        tag: "meta",
+        attrs: { name: "robots", content: "noindex, nofollow" },
+        injectTo: "head",
+      },
+    ],
+  }),
+});
+
+export default defineConfig(({ mode }) => ({
+  // Relative URLs, so the test page works from any domain or subfolder
+  base: mode === TEST_MODE ? "./" : "/",
   plugins: [
     react(),
     tsconfigPaths(),
+    mode === TEST_MODE && markAsTestPage(),
     viteStaticCopy({
       targets: [
         {
@@ -30,14 +53,17 @@ export default defineConfig({
   ],
   build: {
     target: "esnext",
-    outDir: "dist",
+    outDir: mode === TEST_MODE ? "dist-test" : "dist",
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, "index.html"),
-        notification: path.resolve(
-          __dirname,
-          "src/serviceWorkers/notification.ts"
-        ),
+        // The service worker only makes sense inside the extension
+        ...(mode !== TEST_MODE && {
+          notification: path.resolve(
+            __dirname,
+            "src/serviceWorkers/notification.ts"
+          ),
+        }),
       },
       output: {
         entryFileNames(chunkInfo) {
@@ -49,4 +75,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
