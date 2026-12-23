@@ -1,6 +1,7 @@
 ## [2.3.1] - 23-12-2026
 
 - 🔧 chore: update homepage url to `morohoschidanieliosif.site`
+- 🔧 chore: update contact email
 
 ## [2.3.0] - 04-09-2025
 

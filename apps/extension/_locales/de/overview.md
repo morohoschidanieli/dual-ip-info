@@ -39,4 +39,4 @@ Dual IP Info ist die ideale Lösung für Entwickler, Netzwerkadministratoren, Po
 Erweiterung installieren, an die Symbolleiste anheften – und sofort loslegen. Die klare, intuitive Oberfläche bietet dir genau die Infos, die du brauchst – ohne Schnickschnack.
 
 🤝 Support & Feedback
-Einen Fehler entdeckt oder eine Idee zur Verbesserung? Schreib uns: mdi.contact.dev@gmail.com
+Einen Fehler entdeckt oder eine Idee zur Verbesserung? Schreib uns: morohoschidaniel.dev@icloud.com

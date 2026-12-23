@@ -41,4 +41,4 @@
 
 🤝 الدعم والملاحظات
 هل اكتشفت مشكلة أو لديك فكرة لتحسين؟ تواصل معنا عبر البريد الإلكتروني:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com
