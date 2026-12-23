@@ -1,3 +1,7 @@
+## [2.3.3] - 24-12-2026
+
+- 🐛 fix: keep long IPv6 addresses inside the card in the IP history
+
 ## [2.3.2] - 24-12-2026
 
 - 🔧 chore: add test environment that shows the extension as a web page

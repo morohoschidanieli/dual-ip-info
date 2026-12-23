@@ -38,19 +38,25 @@ export const LastIP: FC<LastIPProps> = ({ data }) => {
           <InfoPopover data={data} />
         </VStack>
 
-        <VStack width="100%" paddingY="2">
+        <VStack flex="1" minWidth="0" paddingY="2">
           <VStack width="100%" gap="2">
             <HStack fontWeight="bold" width="100%" justifyContent="flex-start">
               <FormattedDate timestamp={data.timestamp} />
               <FormattedTime timestamp={data.timestamp} />
             </HStack>
-            <HStack width="100%" justifyContent="flex-start">
+            {/* An IPv6 address is too long to share the row with the private IP */}
+            <HStack
+              width="100%"
+              justifyContent="flex-start"
+              flexWrap="wrap"
+              rowGap="1"
+            >
               <Show when={data.ip.v4.public}>
                 <HStack>
                   <Icon>
                     <FaGlobe />
                   </Icon>
-                  <Text>{data.ip.v4.public}</Text>
+                  <Text overflowWrap="anywhere">{data.ip.v4.public}</Text>
                 </HStack>
               </Show>
 
@@ -69,6 +75,7 @@ export const LastIP: FC<LastIPProps> = ({ data }) => {
         <VStack>
           <Button
             variant="plain"
+            paddingX="2"
             title={!allowDeleteFromHistory ? t("cannotDelete") : t("delete")}
             disabled={!allowDeleteFromHistory}
             onClick={() => handleDeleteIP(data.id)}

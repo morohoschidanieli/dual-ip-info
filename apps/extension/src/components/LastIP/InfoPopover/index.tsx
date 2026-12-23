@@ -15,6 +15,7 @@ export const InfoPopover: FC<InfoPopoverProps> = ({ data }) => {
     return (
       <Button
         variant="plain"
+        paddingX="2"
         fontSize="4xl"
         disabled
         title={t("noCountryDetected")}
@@ -27,7 +28,12 @@ export const InfoPopover: FC<InfoPopoverProps> = ({ data }) => {
   return (
     <Popover.Root lazyMount unmountOnExit positioning={{ placement: "right" }}>
       <Popover.Trigger asChild>
-        <Button variant="plain" fontSize="4xl" title={t("showInfo")}>
+        <Button
+          variant="plain"
+          paddingX="2"
+          fontSize="4xl"
+          title={t("showInfo")}
+        >
           <Flag code={data.country_code} />
         </Button>
       </Popover.Trigger>
