@@ -1,3 +1,7 @@
+## [2.0.2] - 23-12-2026
+
+- 🔧 chore: update custom domain to `dualipinfo.online`
+
 ## [2.0.1] - 19-08-2025
 
 - 🔧 chore: modify url for favicon
