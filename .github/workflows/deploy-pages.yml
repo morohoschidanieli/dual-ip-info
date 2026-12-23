@@ -8,22 +8,15 @@ on:
   workflow_call:
 
 jobs:
-  deploy:
-    name: Deploy
+  build:
+    name: Build
     runs-on: ubuntu-latest
 
     permissions:
       contents: read
-      pages: write
-      id-token: write
 
-    concurrency:
-      group: github-pages
-      cancel-in-progress: false
-
-    environment:
-      name: github-pages
-      url: ${{ github.ref_name == 'develop' && format('{0}dev/', steps.deployment.outputs.page_url) || steps.deployment.outputs.page_url }}
+    outputs:
+      artifact-name: ${{ steps.artifact.outputs.name }}
 
     env:
       VITE_APP_TITLE: ${{ vars.VITE_APP_TITLE }}
@@ -69,11 +62,37 @@ jobs:
           npm run build:extension:test
           cp -r apps/extension/dist-test ../production/apps/web/dist/dev
 
+      # Unique for each attempt, so re-running the workflow doesn't find duplicates
+      - name: Set artifact name
+        id: artifact
+        run: echo "name=github-pages-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
+
       - name: Upload to GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
+          name: ${{ steps.artifact.outputs.name }}
           path: production/apps/web/dist
 
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+
+    environment:
+      name: github-pages
+      url: ${{ github.ref_name == 'develop' && steps.deployment.outputs.page_url && format('{0}dev/', steps.deployment.outputs.page_url) || steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact-name }}
