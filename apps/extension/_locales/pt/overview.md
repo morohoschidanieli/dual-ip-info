@@ -39,4 +39,4 @@ Dual IP Info é a ferramenta ideal para desenvolvedores, administradores de rede
 Instale a extensão, fixe-a na barra de ferramentas e tenha acesso imediato a todas as informações de que precisa — por meio de uma interface simples, limpa e intuitiva.
 
 🤝 Suporte e feedback
-Encontrou um bug ou tem uma sugestão? Entre em contato conosco: mdi.contact.dev@gmail.com
+Encontrou um bug ou tem uma sugestão? Entre em contato conosco: morohoschidaniel.dev@icloud.com

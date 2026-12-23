@@ -41,4 +41,4 @@ Nainstalujte rozšíření, připněte jej na panel nástrojů a okamžitě zís
 
 🤝 Podpora a zpětná vazba
 Našli jste chybu nebo máte nápad na zlepšení? Napište nám na:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com

@@ -39,4 +39,4 @@ Dual IP Info is de ideale tool voor ontwikkelaars, netwerkbeheerders, geavanceer
 Installeer de extensie, pin deze aan je werkbalk en je bent meteen klaar om aan de slag te gaan. De eenvoudige en overzichtelijke interface geeft je precies wat je nodig hebt — zonder overbodige functies.
 
 🤝 Ondersteuning & feedback
-Een bug gevonden of een suggestie? Neem contact op via: mdi.contact.dev@gmail.com
+Een bug gevonden of een suggestie? Neem contact op via: morohoschidaniel.dev@icloud.com

@@ -39,4 +39,4 @@ Dual IP Info to idealne rozwiązanie dla programistów, administratorów sieci, 
 Zainstaluj rozszerzenie, przypnij je do paska narzędzi i od razu korzystaj z potrzebnych informacji — dzięki prostemu i przejrzystemu interfejsowi.
 
 🤝 Wsparcie i opinie
-Znalazłeś błąd lub masz sugestię? Napisz do nas: mdi.contact.dev@gmail.com
+Znalazłeś błąd lub masz sugestię? Napisz do nas: morohoschidaniel.dev@icloud.com

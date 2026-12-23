@@ -41,4 +41,4 @@ Uzantıyı yükleyin, araç çubuğuna sabitleyin ve ihtiyacınız olan tüm bil
 
 🤝 Destek & Geri Bildirim
 Bir sorun mu fark ettiniz ya da bir geliştirme fikriniz mi var? Bize yazın:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com

@@ -39,4 +39,4 @@ Dual IP Info is the perfect tool for developers, network administrators, power u
 Install the extension, pin it to your toolbar, and you're good to go. The clean, simple interface gives you exactly what you need — with zero hassle.
 
 🤝 Support & Feedback
-Found a bug or have a suggestion? Get in touch at: mdi.contact.dev@gmail.com
+Found a bug or have a suggestion? Get in touch at: morohoschidaniel.dev@icloud.com

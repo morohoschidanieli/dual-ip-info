@@ -41,4 +41,4 @@ Telepítsd a bővítményt, rögzítsd az eszköztárban, és azonnal hozzáfér
 
 🤝 Támogatás és visszajelzés
 Hibát találtál vagy van egy ötleted a fejlesztésre? Írj nekünk:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com

@@ -39,4 +39,4 @@ Dual IP Info 是开发者、网络管理员、高级用户，或任何希望全�
 安装扩展程序，固定到工具栏，立刻开始使用。简洁直观的界面让您轻松获取所需信息，无任何繁琐操作。
 
 🤝 支持与反馈
-发现问题或有建议？欢迎发送邮件至：mdi.contact.dev@gmail.com
+发现问题或有建议？欢迎发送邮件至：morohoschidaniel.dev@icloud.com

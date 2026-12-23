@@ -1,3 +1,8 @@
+## [2.3.1] - 23-12-2026
+
+- 🔧 chore: update homepage url to `morohoschidanieliosif.site`
+- 🔧 chore: update contact email
+
 ## [2.3.0] - 04-09-2025
 
 - ✨ feat: add new setting to set the frequency of fetching IP changes in background(0.5min, 1min, 2min, 5mins, 10mins)

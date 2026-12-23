@@ -41,4 +41,4 @@ Dual IP Info डेवलपर्स, नेटवर्क एडमिनि�
 
 🤝 सपोर्ट और फीडबैक
 कोई समस्या पाई या सुधार का सुझाव है? हमें लिखें:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com

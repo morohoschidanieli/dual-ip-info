@@ -39,4 +39,4 @@ Dual IP Info este soluția ideală pentru dezvoltatori, administratori de rețea
 Instalează extensia, fixeaz-o în bara de instrumente și ai acces imediat la toate informațiile de care ai nevoie — într-o interfață simplă, clară și intuitivă.
 
 🤝 Suport & feedback
-Ai descoperit o problemă sau ai o idee de îmbunătățire? Scrie-ne la: mdi.contact.dev@gmail.com
+Ai descoperit o problemă sau ai o idee de îmbunătățire? Scrie-ne la: morohoschidaniel.dev@icloud.com

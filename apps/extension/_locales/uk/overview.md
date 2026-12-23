@@ -41,4 +41,4 @@ Dual IP Info — ідеальне рішення для розробників, 
 
 🤝 Підтримка та зворотний зв’язок
 Знайшли проблему чи маєте ідею для покращення? Напишіть нам:
-📧 mdi.contact.dev@gmail.com
+📧 morohoschidaniel.dev@icloud.com
