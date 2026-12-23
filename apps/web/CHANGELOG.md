@@ -1,6 +1,7 @@
 ## [2.0.2] - 23-12-2026
 
 - 🔧 chore: update custom domain to `dualipinfo.online`
+- 🔧 chore: update contact email
 
 ## [2.0.1] - 19-08-2025
 
