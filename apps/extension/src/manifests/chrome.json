@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
   "author": "Daniel Morohoschi",
   "default_locale": "en",
-  "homepage_url": "https://morohoschidanieliosif.me/",
+  "homepage_url": "https://morohoschidanieliosif.site/",
   "description": "__MSG_extensionDesc__",
   "permissions": ["storage", "notifications", "alarms", "idle"],
   "host_permissions": ["https://ipwho.is/"],
